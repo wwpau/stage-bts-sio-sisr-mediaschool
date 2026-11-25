@@ -54,7 +54,7 @@ Chaque dossier à la racine du dépôt correspond directement aux livrables déf
 | Dossier | N° | Livrable attendu | Contenu minimal | Responsable(s) | Statut |
 | :--- | :---: | :--- | :--- | :--- | :---: |
 | [`L1_Dossier_audit_Proxmox/`](./L1_Dossier_audit_Proxmox) | **L1** | Dossier d'audit Proxmox | État initial, comptes/rôles, matrice des droits, risques et mesures appliquées | Paula / Liam / Rawad | 🟡 En cours |
-| [`L2_Script_Tailscale_cron/`](./L2_Script_Tailscale_cron) | **L2** | Script Tailscale + cron | Code commenté, procédure d'installation, fréquence, journaux et tests | Paula | ⚪ À faire |
+| [`L2_Script_Tailscale_cron/`](./L2_Script_Tailscale_cron) | **L2** | Script Tailscale + cron | Code commenté, procédure d'installation, fréquence, journaux et tests | Paula | 🟢 Terminé |
 | [`L3_Configurations_Cisco/`](./L3_Configurations_Cisco) | **L3** | Configurations Cisco | Configurations sauvegardées et commentées de `R1`, `R2`, `SW1` et `SW2` | Paula / Liam / Rawad | ⚪ À faire |
 | [`L4_Schemas_reseau/`](./L4_Schemas_reseau) | **L4** | Schémas réseau | Schéma physique et logique, VLAN, trunks, liaisons, passerelles et plan IP | Équipe (Paula) | ⚪ À faire |
 | [`L5_Dossier_services_Debian/`](./L5_Dossier_services_Debian) | **L5** | Dossier services Debian | Installation et configuration DNS (BIND9), Web, Base de données et VM Backup | Paula / Liam / Rawad | ⚪ À faire |
