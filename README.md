@@ -59,9 +59,10 @@ Chaque dossier à la racine du dépôt correspond directement aux livrables déf
 | [`L4_Schemas_reseau/`](./L4_Schemas_reseau) | **L4** | Schémas réseau | Schéma physique et logique, VLAN, trunks, liaisons, passerelles et plan IP | Équipe (Paula) | 🟢 Terminé |
 | [`L5_Dossier_services_Debian/`](./L5_Dossier_services_Debian) | **L5** | Dossier services Debian | Installation et configuration DNS (BIND9), Web, Base de données et VM Backup | Paula / Liam / Rawad | 🟡 En cours |
 | [`L6_Script_de_sauvegarde/`](./L6_Script_de_sauvegarde) | **L6** | Script de sauvegarde | Script `tar` + SSH (clé Ed25519), planification cron, logs et restauration | Paula | 🟢 Terminé |
-| [`L7_Dossier_de_tests/`](./L7_Dossier_de_tests) | **L7** | Dossier de tests | Scénarios de recette, résultats, captures Wireshark et anomalies | Rawad / Équipe | ⚪ À faire |
-| [`L8_Guide_exploitation/`](./L8_Guide_exploitation) | **L8** | Guide d'exploitation | Procédures courantes, sauvegarde/restauration, accès, dépannage et rollback | Équipe | ⚪ À faire |
+| [`L7_Dossier_de_tests/`](./L7_Dossier_de_tests) | **L7** | Dossier de tests | Scénarios de recette, résultats, captures Wireshark et anomalies | Rawad / Équipe | 🟡 En cours |
+| [`L8_Guide_exploitation/`](./L8_Guide_exploitation) | **L8** | Guide d'exploitation | Procédures courantes, sauvegarde/restauration, accès, dépannage et rollback | Équipe | 🟡 En cours |
 | [`L9_Soutenance_demonstration/`](./L9_Soutenance_demonstration) | **L9** | Soutenance / démonstration | Support de présentation de l'architecture, démonstration et bilan | Équipe | ⚪ À faire |
+```[cite: 10, 11, 12, 13]
 
 ---
 
