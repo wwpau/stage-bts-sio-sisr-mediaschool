@@ -61,8 +61,7 @@ Chaque dossier à la racine du dépôt correspond directement aux livrables déf
 | [`L6_Script_de_sauvegarde/`](./L6_Script_de_sauvegarde) | **L6** | Script de sauvegarde | Script `tar` + SSH (clé Ed25519), planification cron, logs et restauration | Paula | 🟢 Terminé |
 | [`L7_Dossier_de_tests/`](./L7_Dossier_de_tests) | **L7** | Dossier de tests | Scénarios de recette, résultats, captures Wireshark et anomalies | Rawad / Équipe | 🟡 En cours |
 | [`L8_Guide_exploitation/`](./L8_Guide_exploitation) | **L8** | Guide d'exploitation | Procédures courantes, sauvegarde/restauration, accès, dépannage et rollback | Équipe | 🟡 En cours |
-| [`L9_Soutenance_demonstration/`](./L9_Soutenance_demonstration) | **L9** | Soutenance / démonstration | Support de présentation de l'architecture, démonstration et bilan | Équipe | ⚪ À faire |
-```[cite: 10, 11, 12, 13]
+| [`L9_Soutenance_demonstration/`](./L9_Soutenance_demonstration) | **L9** | Soutenance / démonstration | Support de présentation de l'architecture, démonstration et bilan | Équipe | ⚪ À faire |```[cite: 10, 11, 12, 13]
 
 ---
 
