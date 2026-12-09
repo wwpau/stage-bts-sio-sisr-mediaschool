@@ -55,10 +55,10 @@ Chaque dossier à la racine du dépôt correspond directement aux livrables déf
 | :--- | :---: | :--- | :--- | :--- | :---: |
 | [`L1_Dossier_audit_Proxmox/`](./L1_Dossier_audit_Proxmox) | **L1** | Dossier d'audit Proxmox | État initial, comptes/rôles, matrice des droits, risques et mesures appliquées | Paula / Liam / Rawad | 🟡 En cours |
 | [`L2_Script_Tailscale_cron/`](./L2_Script_Tailscale_cron) | **L2** | Script Tailscale + cron | Code commenté, procédure d'installation, fréquence, journaux et tests | Paula | 🟢 Terminé |
-| [`L3_Configurations_Cisco/`](./L3_Configurations_Cisco) | **L3** | Configurations Cisco | Configurations sauvegardées et commentées de `R1`, `R2`, `SW1` et `SW2` | Paula / Liam / Rawad | ⚪ À faire |
-| [`L4_Schemas_reseau/`](./L4_Schemas_reseau) | **L4** | Schémas réseau | Schéma physique et logique, VLAN, trunks, liaisons, passerelles et plan IP | Équipe (Paula) | ⚪ À faire |
-| [`L5_Dossier_services_Debian/`](./L5_Dossier_services_Debian) | **L5** | Dossier services Debian | Installation et configuration DNS (BIND9), Web, Base de données et VM Backup | Paula / Liam / Rawad | ⚪ À faire |
-| [`L6_Script_de_sauvegarde/`](./L6_Script_de_sauvegarde) | **L6** | Script de sauvegarde | Script `rsync`, dump logique DB, planification cron, logs et restauration | Paula | ⚪ À faire |
+| [`L3_Configurations_Cisco/`](./L3_Configurations_Cisco) | **L3** | Configurations Cisco | Configurations sauvegardées et commentées de `R1`, `R2`, `SW1` et `SW2` | Paula / Liam / Rawad | 🟡 En cours |
+| [`L4_Schemas_reseau/`](./L4_Schemas_reseau) | **L4** | Schémas réseau | Schéma physique et logique, VLAN, trunks, liaisons, passerelles et plan IP | Équipe (Paula) | 🟢 Terminé |
+| [`L5_Dossier_services_Debian/`](./L5_Dossier_services_Debian) | **L5** | Dossier services Debian | Installation et configuration DNS (BIND9), Web, Base de données et VM Backup | Paula / Liam / Rawad | 🟡 En cours |
+| [`L6_Script_de_sauvegarde/`](./L6_Script_de_sauvegarde) | **L6** | Script de sauvegarde | Script `tar` + SSH (clé Ed25519), planification cron, logs et restauration | Paula | 🟢 Terminé |
 | [`L7_Dossier_de_tests/`](./L7_Dossier_de_tests) | **L7** | Dossier de tests | Scénarios de recette, résultats, captures Wireshark et anomalies | Rawad / Équipe | ⚪ À faire |
 | [`L8_Guide_exploitation/`](./L8_Guide_exploitation) | **L8** | Guide d'exploitation | Procédures courantes, sauvegarde/restauration, accès, dépannage et rollback | Équipe | ⚪ À faire |
 | [`L9_Soutenance_demonstration/`](./L9_Soutenance_demonstration) | **L9** | Soutenance / démonstration | Support de présentation de l'architecture, démonstration et bilan | Équipe | ⚪ À faire |
