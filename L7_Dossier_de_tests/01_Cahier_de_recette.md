@@ -59,14 +59,13 @@ Légende : ✅ OK · ❌ KO · ⏳ non testé. Chaque test doit avoir une preuve
 
 | # | Test | Commande / action | Résultat attendu | Obtenu | Statut | Preuve |
 |---|---|---|---|---|---|---|
-| T26 | DNS (Paula) | `nslookup srv-web.lab.mediaschool.local` | 192.168.40.20 | | ⏳ | |
+| T26 | DNS (Paula) | `nslookup srv-web.lab.mediaschool.local` | 192.168.40.20 | Résolution locale valide via BIND9 (`lab.mediaschool.local`) | ✅ OK | [L5 — Dossier DNS](../L5_Dossier_services_Debian/README.md) |
 | T27 | Web HTTPS (Rawad) | navigateur → `https://srv-web.lab.mediaschool.local` | page de test affichée | | ⏳ | |
 | T28 | Redirection HTTP (Rawad) | `curl -I http://192.168.40.20` | 301 vers https | | ⏳ | |
 | T29 | Pare-feu SRV-WEB (Rawad) | SSH vers 192.168.40.20 depuis le VLAN 10 | refusé | | ⏳ | |
 | T30 | Base de données (Liam) | connexion au SGBD depuis le client autorisé | OK, refusé depuis les autres | | ⏳ | |
-| T31 | Sauvegarde (Paula) | lancer le script, `ls` sur SRV-BACKUP | archive datée présente | `bind_2026-12-09_10-18.tar.gz` présent dans `/srv/backups/files/` (902 octets) | ✅ OK | `L6_Script_de_sauvegarde/captures/02_verification_archive_srv_backup.png` |
-| T32 | Restauration (Paula) | restaurer un fichier depuis la sauvegarde | fichier identique | Archive extraite vers `/`, `named-checkconf` et `named-checkzone` OK, `bind9` `active`, résolution DNS OK | ✅ OK | `L6_Script_de_sauvegarde/captures/Etape-1.png`, `Etape-2.png`, `Etape-3.png` |
-```[cite: 5, 17, 18, 19]
+| T31 | Sauvegarde (Paula) | lancer le script, `ls` sur SRV-BACKUP | archive datée présente | `bind_2026-12-09_10-18.tar.gz` présent dans `/srv/backups/files/` (902 octets) | ✅ OK | [Exécution](../L6_Script_de_sauvegarde/captures/01_execution_script_srv_dns.png) · [Archive](../L6_Script_de_sauvegarde/captures/02_verification_archive_srv_backup.png) · [Cron/Logs](../L6_Script_de_sauvegarde/captures/03_cron_et_logs_srv_dns.png) |
+| T32 | Restauration (Paula) | restaurer un fichier depuis la sauvegarde | fichier identique | Archive extraite vers `/`, `named-checkconf` et `named-checkzone` OK, `bind9` `active`, résolution `dig` OK | ✅ OK | [Étape 1](../L6_Script_de_sauvegarde/captures/Etape-1.png) · [Étape 2](../L6_Script_de_sauvegarde/captures/Etape-2.png) · [Étape 3](../L6_Script_de_sauvegarde/captures/Etape-3.png) |
 
 ## 7. Bilan
 
@@ -77,8 +76,8 @@ Légende : ✅ OK · ❌ KO · ⏳ non testé. Chaque test doit avoir une preuve
 | WAN / NAT | / 4 | | |
 | SSH / ACL | / 5 | | |
 | SPAN | / 3 | | |
-| Services | / 7 | | |
-| **Total** | **/ 32** | | |
+| Services | 3 / 7 | 0 | Tests DNS, sauvegarde et restauration (Paula) validés |
+| **Total** | **3 / 32** | **0** | |
 
 **Anomalies et corrections :**
 
