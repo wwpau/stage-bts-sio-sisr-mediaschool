@@ -1,0 +1,13 @@
+[Unit]
+Description=SRV-WEB configuration au premier demarrage
+After=network-online.target
+Wants=network-online.target
+ConditionPathExists=!/var/lib/srv-web-setup.done
+
+[Service]
+Type=oneshot
+ExecStart=/bin/sh /usr/local/sbin/srv-web-setup.sh
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target
