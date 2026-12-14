@@ -1,0 +1,33 @@
+Preuves SRV-WEB - 01/12/2026 13:13 (depuis le PC hote, redirection NAT VirtualBox)
+
+== curl -skI https://127.0.0.1:8443/ ==
+HTTP/1.1 200 OK
+Server: nginx
+Date: Tue, 01 Dec 2026 12:13:09 GMT
+Content-Type: text/html
+Content-Length: 242
+Last-Modified: Tue, 01 Dec 2026 11:27:49 GMT
+Connection: keep-alive
+ETag: "6b0eaf35-f2"
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+Accept-Ranges: bytes
+
+== curl -sI http://127.0.0.1:8080/ ==
+HTTP/1.1 301 Moved Permanently
+Server: nginx
+Date: Tue, 01 Dec 2026 12:13:09 GMT
+Content-Type: text/html
+Content-Length: 162
+Connection: keep-alive
+Location: https://127.0.0.1/
+
+== curl -sk https://127.0.0.1:8443/ ==
+<!DOCTYPE html>
+<html lang="fr">
+<head><meta charset="utf-8"><title>SRV-WEB - lab.mediaschool.local</title></head>
+<body>
+  <h1>SRV-WEB op&eacute;rationnel</h1>
+  <p>VLAN 40 - 192.168.40.20 - Maquette BTS SISR Mediaschool</p>
+</body>
+</html>
