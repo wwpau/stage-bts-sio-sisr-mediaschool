@@ -5,7 +5,7 @@
 
 **Légende :** ✅ OK · ❌ KO · ⏳ non testé. Chaque test doit avoir une preuve (capture ou sortie de commande).
 
-> **Note sur le périmètre testé :** Les preuves réseau ci-dessous couvrent le **Bloc 1 (`SW1` et `R1`)**, configuré et validé physiquement par Paula. Les équipements `SW2` et `R2` (périmètre Liam, absent lors de la session sur site) ainsi que les tests d'interconnexion associés restent en attente (`⏳`).
+> **État d'avancement :** Les tests marqués `✅ OK` correspondent aux périmètres déjà réceptionnés sur maquette (Services VLAN 40 et Bloc 1 réseau `SW1`/`R1`). Les autres rubriques (`⏳`) seront complétées au fur et à mesure des validations de l'équipe (Bloc 2 `SW2`/`R2`, WAN/NAT, ACL et SPAN).
 
 ---
 
