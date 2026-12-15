@@ -73,13 +73,13 @@
 
 | # | Test | Commande / action | Résultat attendu | Obtenu | Statut | Preuve |
 | :--- | :--- | :--- | :--- | :--- | :---: | :--- |
-| **T26** | DNS (Paula) | `nslookup srv-web.lab.mediaschool.local` | 192.168.40.20 | Zone directe `lab.mediaschool.local` active et vérifiée sous BIND9 (`192.168.40.10`) | ✅ OK | L5 — Config Debian VLAN 40 |
+| **T26** | DNS (Paula) | `nslookup srv-web.lab.mediaschool.local` | 192.168.40.20 | Zone directe `lab.mediaschool.local` active et vérifiée sous BIND9 (`192.168.40.10`) | ✅ OK | [Voir preuve L5 (BIND9)](../L5_Dossier_services_Debian/) |sous BIND9 (`192.168.40.10`) | ✅ OK | L5 — Config Debian VLAN 40 |
 | **T27** | Web HTTPS (Rawad) | navigateur → `https://srv-web.lab.mediaschool.local` | page de test affichée | | ⏳ | |
 | **T28** | Redirection HTTP (Rawad) | `curl -I http://192.168.40.20` | 301 vers https | | ⏳ | |
 | **T29** | Pare-feu SRV-WEB (Rawad) | SSH vers 192.168.40.20 depuis le VLAN 10 | refusé | | ⏳ | |
 | **T30** | Base de données (Liam) | connexion au SGBD depuis le client autorisé | OK, refusé depuis les autres | | ⏳ | |
-| **T31** | Sauvegarde (Paula) | lancer le script, ls sur SRV-BACKUP | archive datée présente | `bind_2026-12-09_10-18.tar.gz` présent dans `/srv/backups/files/` (902 octets) | ✅ OK | Exécution · Archive · Cron/Logs |
-| **T32** | Restauration (Paula) | restaurer un fichier depuis la sauvegarde | fichier identique | Archive extraite vers `/`, `named-checkconf` et `named-checkzone` OK, `bind9` active, résolution `dig` OK | ✅ OK | Étape 1 · Étape 2 · Étape 3 |
+| **T31** | Sauvegarde (Paula) | lancer le script, ls sur SRV-BACKUP | archive datée présente | `bind_2026-12-09_10-18.tar.gz` présent dans `/srv/backups/files/` (902 octets) | ✅ OK | [Voir preuve L6 (Sauvegarde)](../L6_Script_de_sauvegarde/) |
+| **T32** | Restauration (Paula) | restaurer un fichier depuis la sauvegarde | fichier identique | Archive extraite vers `/`, `named-checkconf` et `named-checkzone` OK, `bind9` active, résolution `dig` OK | ✅ OK | [Voir preuve L6 (Restauration)](../L6_Script_de_sauvegarde/) |
 
 ---
 
