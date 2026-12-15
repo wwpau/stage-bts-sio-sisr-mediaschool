@@ -73,7 +73,7 @@
 
 | # | Test | Commande / action | Résultat attendu | Obtenu | Statut | Preuve |
 | :--- | :--- | :--- | :--- | :--- | :---: | :--- |
-| **T26** | DNS (Paula) | `nslookup srv-web.lab.mediaschool.local` | 192.168.40.20 | Zone directe `lab.mediaschool.local` active et vérifiée sous BIND9 (`192.168.40.10`) | ✅ OK | [Voir preuve L5 (BIND9)](../L5_Dossier_services_Debian/) |sous BIND9 (`192.168.40.10`) | ✅ OK | L5 — Config Debian VLAN 40 |
+| **T26** | DNS (Paula) | `nslookup srv-web.lab.mediaschool.local` | 192.168.40.20 | Zone directe `lab.mediaschool.local` active et vérifiée sous BIND9 (`192.168.40.10`) | ✅ OK | [Config BIND9](../L5_Dossier_services_Debian/01_commandes_SRV-DNS_SRV-BACKUP.md) · [PDF L5](../L5_Dossier_services_Debian/L5_conf_debian_vlan40.pdf) |
 | **T27** | Web HTTPS (Rawad) | navigateur → `https://srv-web.lab.mediaschool.local` | page de test affichée | | ⏳ | |
 | **T28** | Redirection HTTP (Rawad) | `curl -I http://192.168.40.20` | 301 vers https | | ⏳ | |
 | **T29** | Pare-feu SRV-WEB (Rawad) | SSH vers 192.168.40.20 depuis le VLAN 10 | refusé | | ⏳ | |
