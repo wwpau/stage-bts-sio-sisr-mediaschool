@@ -27,12 +27,12 @@
 | # | Test | Commande / action | Résultat attendu | Obtenu | Statut | Preuve |
 | :--- | :--- | :--- | :--- | :--- | :---: | :--- |
 | **T07** | Sous-interfaces | `show ip interface brief` | .2 (R1) / .3 (R2) up/up sur chaque VLAN | **R1 :** `Gi0/0.10` (`.10.2`), `.20` (`.20.2`), `.30` (`.30.2`) et `.40` (`.40.2`) en `up/up` avec encapsulation `802.1Q` (`R2` non testé) | ✅ OK | ![R1-01](captures/R1_01_subinterfaces.png)<br>![R1-02](captures/R1_02_encapsulation_dot1q.png) |
-| **T08** | Lien R1–R2 | `ping 10.0.250.2` depuis R1 | succès | Non testé (`R2` indisponible sur site) | ⏳ | — |
+| **T08** | Lien R1–R2 | `ping 10.0.250.2` depuis R1 | succès | Non testé R2 | ⏳ | — |
 | **T09** | DHCP | poste VLAN 10 : `ipconfig /all` | IP entre .20 et .200, passerelle .1, DNS 192.168.40.10 | Non testé sur poste client | ⏳ | — |
 | **T10** | Routage inter-VLAN | poste VLAN 10 → `ping 192.168.40.20` | succès | **R1 :** table de routage inter-VLAN active (`C`/`L` pour VLANs 10–40) et ping `R1 → SVI VLAN 30` (`192.168.30.11`) `100% (5/5)` OK (test depuis poste VLAN 10 en attente) | ⏳ | ![R1-04](captures/R1_04_routing_table.png)<br>![R1-06](captures/R1_06_ping_intervlan.png) |
 | **T11** | HSRP état | `show standby brief` | R1 Active (110), R2 Standby (100) | **R1 :** groupes HSRP `10, 20, 30, 40` opérationnels en état `Active` (`R2` non testé) | ✅ OK | ![R1-03](captures/R1_03_hsrp.png) |
-| **T12** | Bascule HSRP | `ping -t 192.168.10.1`, puis éteindre l'interface de R1 | R2 devient Active, ≤ 3 pertes | Non testé (`R2` indisponible sur site) | ⏳ | — |
-| **T13** | Preempt | rallumer R1 | R1 redevient Active | Non testé (`R2` indisponible sur site) | ⏳ | — |
+| **T12** | Bascule HSRP | `ping -t 192.168.10.1`, puis éteindre l'interface de R1 | R2 devient Active, ≤ 3 pertes | Non testé R2 | ⏳ | — |
+| **T13** | Preempt | rallumer R1 | R1 redevient Active | Non testé R2 | ⏳ | — |
 
 ---
 
