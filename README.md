@@ -56,12 +56,14 @@ Chaque dossier à la racine du dépôt correspond directement aux livrables déf
 | [`L1_Dossier_audit_Proxmox/`](./L1_Dossier_audit_Proxmox) | **L1** | Dossier d'audit Proxmox | État initial, comptes/rôles, matrice des droits, risques et mesures appliquées | Paula / Liam / Rawad | 🟡 En cours |
 | [`L2_Script_Tailscale_cron/`](./L2_Script_Tailscale_cron) | **L2** | Script Tailscale + cron | Code commenté, procédure d'installation, fréquence, journaux et tests | Paula | 🟢 Terminé |
 | [`L3_Configurations_Cisco/`](./L3_Configurations_Cisco) | **L3** | Configurations Cisco | Configurations sauvegardées et commentées de `R1`, `R2`, `SW1` et `SW2` | Paula / Liam / Rawad | 🟡 En cours |
-| [`L4_Schemas_reseau/`](./L4_Schemas_reseau) | **L4** | Schémas réseau | Schéma physique et logique, VLAN, trunks, liaisons, passerelles et plan IP | Équipe (Paula) | 🟢 Terminé |
+| [`L4_Schemas_reseau/`](./L4_Schemas_reseau) | **L4** | Schémas réseau | Schéma physique et logique, VLAN, trunks, liaisons, passerelles et plan IP (Excel) | Paula (Équipe) | 🟢 Terminé |
 | [`L5_Dossier_services_Debian/`](./L5_Dossier_services_Debian) | **L5** | Dossier services Debian | Installation et configuration DNS (BIND9), Web, Base de données et VM Backup | Paula / Liam / Rawad | 🟡 En cours |
 | [`L6_Script_de_sauvegarde/`](./L6_Script_de_sauvegarde) | **L6** | Script de sauvegarde | Script `tar` + SSH (clé Ed25519), planification cron, logs et restauration | Paula | 🟢 Terminé |
-| [`L7_Dossier_de_tests/`](./L7_Dossier_de_tests) | **L7** | Dossier de tests | Scénarios de recette, résultats, captures Wireshark et anomalies | Rawad / Équipe | 🟡 En cours |
-| [`L8_Guide_exploitation/`](./L8_Guide_exploitation) | **L8** | Guide d'exploitation | Procédures courantes, sauvegarde/restauration, accès, dépannage et rollback | Équipe | 🟡 En cours |
-| [`L9_Soutenance_demonstration/`](./L9_Soutenance_demonstration) | **L9** | Soutenance / démonstration | Support de présentation de l'architecture, démonstration et bilan | Équipe | ⚪ À faire |```[cite: 10, 11, 12, 13]
+| [`L7_Dossier_de_tests/`](./L7_Dossier_de_tests) | **L7** | Dossier de tests | Scénarios de recette, résultats, captures et anomalies | Paula / Rawad / Équipe | 🟡 En cours |
+| [`L8_Guide_exploitation/`](./L8_Guide_exploitation) | **L8** | Guide d'exploitation | Procédures courantes, montage maquette, récupération ROMMON, sauvegarde/restauration et dépannage | Paula / Équipe | 🟡 En cours |
+| [`L9_Soutenance_demonstration/`](./L9_Soutenance_demonstration) | **L9** | Soutenance / démonstration | Support de présentation de l'architecture, démonstration et bilan | Équipe | ⚪ À faire |
+
+> **Suivi d'avancement :** Les livrables individuels `L2`, `L4` et `L6` sont finalisés. Pour les livrables partagés marqués `🟡 En cours`, l'ensemble du périmètre attribué à Paula est également terminé et validé (`L1` état initial Proxmox, `L3` configurations `R1`/`SW1`, `L5` DNS BIND9 et préparation `SRV-BACKUP`, `L7` recette du Bloc 1 et des services VLAN 40, `L8` guides de montage maquette et récupération ROMMON).
 
 ---
 
